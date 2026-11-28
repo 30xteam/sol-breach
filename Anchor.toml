@@ -1,0 +1,19 @@
+[toolchain]
+anchor_version = "0.30.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+sol_breach = "D8SxqMCjXCdeQ7qZNqPZjeQNLk1XQEKSi7j1DDEJHS1A"
+
+[programs.localnet]
+sol_breach = "D8SxqMCjXCdeQ7qZNqPZjeQNLk1XQEKSi7j1DDEJHS1A"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Devnet"
+wallet = "~/.config/solana/id.json"
